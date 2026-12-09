@@ -1,0 +1,79 @@
+{
+ "instruction": "mls.cm",
+ "fields": {
+  "md": 0,
+  "rs1": 10
+ },
+ "types": {
+  "m0": "i32"
+ },
+ "buffers": {
+  "src": [
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5"
+  ],
+  "round": [
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999,
+   999
+  ]
+ },
+ "registers": {
+  "a0": {
+   "buffer": "src",
+   "word": 0
+  },
+  "a1": {
+   "buffer": "round",
+   "word": 0
+  }
+ },
+ "expect": {
+  "m0": [
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5",
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0x5a5a5a5a",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5",
+   "0xa5a5a5a5"
+  ],
+  "amestatus": 0
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "instruction": "ame.acquire",
+ "acquire": false,
+ "fields": {
+  "rd": 13,
+  "rs1": 11
+ },
+ "registers": {
+  "a1": "0x40"
+ },
+ "expect": {
+  "ameown": 0,
+  "a3": "0x8"
+ }
+}

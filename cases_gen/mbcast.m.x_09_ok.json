@@ -1,0 +1,56 @@
+{
+ "instruction": "mbcast.m.x",
+ "fields": {
+  "md": 3,
+  "rs1": 10,
+  "rs2": 11
+ },
+ "types": {
+  "m3": "0x20300120"
+ },
+ "tiles": {
+  "m3": [
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003",
+   "0x5a5a0003"
+  ]
+ },
+ "registers": {
+  "a0": "0x55aa55aa",
+  "a1": "0x40000020"
+ },
+ "expect": {
+  "m3": [
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab",
+   "0x4eab54ab"
+  ],
+  "amestatus": 0
+ }
+}

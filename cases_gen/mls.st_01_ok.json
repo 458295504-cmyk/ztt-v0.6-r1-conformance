@@ -1,0 +1,87 @@
+{
+ "instruction": "mls.st",
+ "fields": {
+  "md": 14,
+  "rs1": 10,
+  "rs2": 11
+ },
+ "types": {
+  "m14": "0x40000020"
+ },
+ "buffers": {
+  "mem": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7"
+  ]
+ },
+ "registers": {
+  "a1": "0x20",
+  "a0": {
+   "buffer": "mem",
+   "word": 0
+  }
+ },
+ "expect": {
+  "m14": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "amestatus": 0
+ }
+}

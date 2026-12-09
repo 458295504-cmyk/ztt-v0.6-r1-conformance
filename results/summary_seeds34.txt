@@ -1,0 +1,39 @@
+# Hand-written seeds (isa/cases_r1): verdict on gem5
+# column 1: how the verdict was obtained
+#   judge     = re-run by mutate.py --run on 2026-12-07 (seed of an equiv mutant)
+#   20261208  = run directly on 2026-12-08 (no equiv mutant needed this seed)
+
+20261208 PASS agettyp
+20261208 PASS agettyp.acc2
+judge    PASS ame.acquire.badesc
+20261208 PASS ame.release.noown
+20261208 PASS asettyp
+20261208 PASS asettyp.acc2
+judge    PASS mbcast.m.x
+judge    PASS mbcast.m.x.neg
+judge    PASS mgettyp
+judge    PASS mgettyp.two
+judge    PASS mls.1r
+judge    PASS mls.1r.neg
+judge    PASS mls.cm
+judge    PASS mls.cm.neg
+judge    PASS mls.rm.one
+judge    PASS mls.st
+judge    PASS mls.st.24
+judge    PASS mls.tst
+judge    PASS mls.tst.24
+judge    PASS msettyp
+judge    PASS msettyp.md4
+judge    PASS mss.1r
+judge    PASS mss.1r.neg
+judge    PASS mss.cm
+judge    PASS mss.cm.one
+judge    PASS mss.rm.one
+judge    PASS mss.st.24
+judge    PASS mss.tst
+judge    PASS mss.tst.24
+20261208 PASS mzero2d.acc
+20261208 PASS mzero2d.acc.var
+judge    PASS mzero2d.m
+judge    PASS mzero2d.m.var
+20261208 PASS release

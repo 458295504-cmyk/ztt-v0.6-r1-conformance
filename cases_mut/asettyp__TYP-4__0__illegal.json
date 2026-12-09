@@ -1,0 +1,48 @@
+{
+ "instruction": "asettyp",
+ "fields": {
+  "ad": 1,
+  "rs1": 11
+ },
+ "types": {
+  "m2": "i32",
+  "m3": "i32",
+  "m4": "i32",
+  "acc1": "i32"
+ },
+ "tiles": {
+  "m2": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ "registers": {
+  "a1": "0xffffffff"
+ },
+ "before": [
+  [
+   "mmov.a.m",
+   {
+    "acc": 1,
+    "ms": 2
+   }
+  ]
+ ],
+ "expect": {
+  "amestatus": 1
+ }
+}

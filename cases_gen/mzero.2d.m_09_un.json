@@ -1,0 +1,47 @@
+{
+ "instruction": "mzero.2d.m",
+ "fields": {
+  "md": 12
+ },
+ "tiles": {
+  "m12": [
+   "0xfffffff0",
+   "0xffffffef",
+   "0xffffffee",
+   "0xffffffed",
+   "0xffffffec",
+   "0xffffffeb",
+   "0xffffffea",
+   "0xffffffe9",
+   "0xffffffe8",
+   "0xffffffe7",
+   "0xffffffe6",
+   "0xffffffe5",
+   "0xffffffe4",
+   "0xffffffe3",
+   "0xffffffe2",
+   "0xffffffe1"
+  ]
+ },
+ "expect": {
+  "m12": [
+   "0xfffffff0",
+   "0xffffffef",
+   "0xffffffee",
+   "0xffffffed",
+   "0xffffffec",
+   "0xffffffeb",
+   "0xffffffea",
+   "0xffffffe9",
+   "0xffffffe8",
+   "0xffffffe7",
+   "0xffffffe6",
+   "0xffffffe5",
+   "0xffffffe4",
+   "0xffffffe3",
+   "0xffffffe2",
+   "0xffffffe1"
+  ],
+  "amestatus": 1
+ }
+}

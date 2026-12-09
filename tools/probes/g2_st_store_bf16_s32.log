@@ -1,0 +1,36 @@
+Artifacts: /tmp/probe_dtype7/case.fLQjsq
+riscv64-unknown-elf-gcc -mabi=lp64d -O2 -g -Wall -Wextra -Werror -ffreestanding -fno-builtin -mcmodel=medany -fno-unwind-tables -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections -DCASE_CUSTOM -I/home/mcj/AME_gem5-ztt-v0.6-dev/example/common/include -I/home/mcj/AME_Dialect_测试指南/isa -march=rv64gc -fno-tree-vectorize /home/mcj/AME_gem5-ztt-v0.6-dev/example/common/crt0.S /home/mcj/AME_gem5-ztt-v0.6-dev/example/common/runtime.c /home/mcj/AME_Dialect_测试指南/isa/main.c /home/mcj/AME_Dialect_测试指南/isa/trap.S /tmp/probe_dtype7/case.fLQjsq/case.S /tmp/probe_dtype7/case.fLQjsq/case.c -nostdlib -static -Wl\,-T\,/home/mcj/AME_gem5-ztt-v0.6-dev/example/common/link.ld -Wl\,--gc-sections -Wl\,--build-id=none -o /tmp/probe_dtype7/case.fLQjsq/probe.elf 
+riscv64-unknown-elf-gcc (14.2.0+19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/mcj/local/usr/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../riscv64-unknown-elf/bin/ld: warning: /tmp/probe_dtype7/case.fLQjsq/probe.elf has a LOAD segment with RWX permissions
+/home/mcj/AME_gem5-ztt-v0.6-dev/build/RISCV/gem5.opt -d /tmp/probe_dtype7/case.fLQjsq/m5out --debug-flags=Exec --debug-file=exec.log /home/mcj/AME_gem5-ztt-v0.6-dev/example/ame_config.py --cpu minor --mem-size 128MiB --cmd /tmp/probe_dtype7/case.fLQjsq/probe.elf 
+Could not find platform dependent libraries <exec_prefix>
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:691: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (128 Mbytes)
+src/arch/generic/semihosting.cc:130: info: Semihosting: Shifting elapsed ticks by 8 bits.
+warn: RISC-V profile RVA23S64 has mandatory extensions not implemented/reportable by this gem5 configuration: H, Za64rs, Zawrs, Zcmop, Ziccamoa, Ziccif, Zicclsm, Ziccrse, Zihintntl, Zimop, Zkt, Zvbb, Zvkt, Sha, Shgatpa, Shtvala, Shvsatpa, Shvstvala, Ss1p13, Ssccptr, Sscofpmf, Ssnpm, Ssstateen, Sstc, Supm, Svade, Svinval, Svpbmt
+src/arch/riscv/isa.cc:347: info: RISC-V vector extension enabled, VLEN = 256 bits, ELEN = 64 bits
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/dev/serial/terminal.cc:174: warn: Sockets disabled, not accepting terminal connections
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.1.1-dev
+gem5 compiled Oct 22 2026 15:59:05
+gem5 started Dec  7 2026 01:07:04
+gem5 executing on tilelang, pid 1860967
+command line: /home/mcj/AME_gem5-ztt-v0.6-dev/build/RISCV/gem5.opt -d /tmp/probe_dtype7/case.fLQjsq/m5out --debug-flags=Exec --debug-file=exec.log /home/mcj/AME_gem5-ztt-v0.6-dev/example/ame_config.py --cpu minor --mem-size 128MiB --cmd /tmp/probe_dtype7/case.fLQjsq/probe.elf
+
+info: Standard input is not a terminal, disabling listeners.
+N=4 UDS=32 owner=0 MS=1
+src/dev/isa_fake.cc:59: warn: Device system.membus.badaddr_responder accessed by read to address 0 size=8. Access message: warn
+ACTUAL amestatus 0x0
+ACTUAL out 0x12011200 0x12031202 0x12111210 0x12131212 0x00000777 0x00000777 0x00000777 0x00000777 0x12051204 0x12071206 0x12151214 0x12171216 0x00000777 0x00000777 0x00000777 0x00000777 0x12091208 0x120b120a 0x12191218 0x121b121a 0x00000777 0x00000777 0x00000777 0x00000777 0x120d120c 0x120f120e 0x121d121c 0x121f121e 0x00000777 0x00000777 0x00000777 0x00000777
+FAIL out[0] expected=0xdeadbeef actual=0x12011200
+gem5 exit: semi:ADP_Stopped_ApplicationExit at tick 312049000

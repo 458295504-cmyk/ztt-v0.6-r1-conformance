@@ -1,0 +1,49 @@
+{
+ "instruction": "mzero.2d.acc",
+ "fields": {
+  "acc": 31
+ },
+ "types": {
+  "m2": "i32",
+  "acc0": "i32"
+ },
+ "tiles": {
+  "m2": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ "before": [
+  [
+   "mmov.a.m",
+   {
+    "acc": 0,
+    "ms": 2
+   }
+  ]
+ ],
+ "after": [
+  [
+   "mmov.m.a",
+   {
+    "md": 3,
+    "acc": 0
+   }
+  ]
+ ],
+ "expect_trap": 2
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "mzero.2d.acc",
+  "fields": {"acc": 0},
+  "types": {"m2": "i32", "acc0": "i32"},
+  "tiles": {"m2": [7,7,7,7, 7,7,7,7, 7,7,7,7, 7,7,7,7]},
+  "before": [["mmov.a.m", {"acc": 0, "ms": 2}]],
+  "after": [["mmov.m.a", {"md": 3, "acc": 0}]],
+  "expect": {
+    "m3": [0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0],
+    "amestatus": 0
+  }
+}

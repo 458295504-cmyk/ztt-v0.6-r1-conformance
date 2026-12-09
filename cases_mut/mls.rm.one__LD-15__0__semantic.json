@@ -1,0 +1,74 @@
+{
+ "instruction": "mls.rm",
+ "fields": {
+  "md": 0,
+  "rs1": 10
+ },
+ "types": {
+  "m0": "i32"
+ },
+ "buffers": {
+  "input": [
+   "0xffffffff",
+   "0xfffffffe",
+   "0xfffffffd",
+   "0xfffffffc",
+   "0xfffffffb",
+   "0xfffffffa",
+   "0xfffffff9",
+   "0xfffffff8",
+   "0xfffffff7",
+   "0xfffffff6",
+   "0xfffffff5",
+   "0xfffffff4",
+   "0xfffffff3",
+   "0xfffffff2",
+   "0xfffffff1",
+   "0xfffffff0"
+  ]
+ },
+ "registers": {
+  "a0": {
+   "buffer": "input"
+  }
+ },
+ "expect": {
+  "m0": [
+   "0xffffffff",
+   "0xfffffffe",
+   "0xfffffffd",
+   "0xfffffffc",
+   "0xfffffffb",
+   "0xfffffffa",
+   "0xfffffff9",
+   "0xfffffff8",
+   "0xfffffff7",
+   "0xfffffff6",
+   "0xfffffff5",
+   "0xfffffff4",
+   "0xfffffff3",
+   "0xfffffff2",
+   "0xfffffff1",
+   "0xfffffff0"
+  ],
+  "input": [
+   "0xffffffff",
+   "0xfffffffe",
+   "0xfffffffd",
+   "0xfffffffc",
+   "0xfffffffb",
+   "0xfffffffa",
+   "0xfffffff9",
+   "0xfffffff8",
+   "0xfffffff7",
+   "0xfffffff6",
+   "0xfffffff5",
+   "0xfffffff4",
+   "0xfffffff3",
+   "0xfffffff2",
+   "0xfffffff1",
+   "0xfffffff0"
+  ],
+  "amestatus": 0
+ }
+}

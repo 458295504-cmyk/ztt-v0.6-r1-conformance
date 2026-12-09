@@ -1,0 +1,61 @@
+{
+ "instruction": "mls.cm",
+ "fields": {
+  "md": 12,
+  "rs1": 10
+ },
+ "types": {
+  "m12": "0x40000020"
+ },
+ "buffers": {
+  "mem": [
+   "0x000003e7",
+   "0x000003e7",
+   "0xfffffff3",
+   "0xffffffef",
+   "0xffffffeb",
+   "0xffffffe7",
+   "0xfffffff2",
+   "0xffffffee",
+   "0xffffffea",
+   "0xffffffe6",
+   "0xfffffff1",
+   "0xffffffed",
+   "0xffffffe9",
+   "0xffffffe5",
+   "0xfffffff0",
+   "0xffffffec",
+   "0xffffffe8",
+   "0xffffffe4",
+   "0x000003e7",
+   "0x000003e7"
+  ]
+ },
+ "registers": {
+  "a0": {
+   "buffer": "mem",
+   "word": 2
+  }
+ },
+ "expect": {
+  "m12": [
+   "0xfffffff3",
+   "0xfffffff2",
+   "0xfffffff1",
+   "0xfffffff0",
+   "0xffffffef",
+   "0xffffffee",
+   "0xffffffed",
+   "0xffffffec",
+   "0xffffffeb",
+   "0xffffffea",
+   "0xffffffe9",
+   "0xffffffe8",
+   "0xffffffe7",
+   "0xffffffe6",
+   "0xffffffe5",
+   "0xffffffe4"
+  ],
+  "amestatus": 0
+ }
+}

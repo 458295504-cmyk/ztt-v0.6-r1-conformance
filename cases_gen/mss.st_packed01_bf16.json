@@ -1,0 +1,103 @@
+{
+ "instruction": "mss.st",
+ "fields": {
+  "ms1": 7,
+  "rs1": 10,
+  "rs2": 11
+ },
+ "types": {
+  "m7": "0x20300110"
+ },
+ "tiles": {
+  "m7": [
+   "0xfff7fff8",
+   "0xfff5fff6",
+   "0xfff3fff4",
+   "0xfff1fff2",
+   "0xffeffff0",
+   "0xffedffee",
+   "0xffebffec",
+   "0xffe9ffea",
+   "0xffe7ffe8",
+   "0xffe5ffe6",
+   "0xffe3ffe4",
+   "0xffe1ffe2",
+   "0xffdfffe0",
+   "0xffddffde",
+   "0xffdbffdc",
+   "0xffd9ffda"
+  ]
+ },
+ "buffers": {
+  "out": [
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7"
+  ]
+ },
+ "registers": {
+  "a1": "0x20",
+  "a0": {
+   "buffer": "out",
+   "word": 0
+  }
+ },
+ "expect": {
+  "out": [
+   "0xfff7fff8",
+   "0xfff5fff6",
+   "0xffe7ffe8",
+   "0xffe5ffe6",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xfff3fff4",
+   "0xfff1fff2",
+   "0xffe3ffe4",
+   "0xffe1ffe2",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xffeffff0",
+   "0xffedffee",
+   "0xffdfffe0",
+   "0xffddffde",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0x000003e7",
+   "0xffebffec",
+   "0xffe9ffea",
+   "0xffdbffdc",
+   "0xffd9ffda"
+  ],
+  "amestatus": 0
+ }
+}

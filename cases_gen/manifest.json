@@ -1,0 +1,3602 @@
+[
+ {
+  "insn": "ame.acquire",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000002",
+   "mode": "reserved"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_00_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_01_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0xffffffff",
+   "mode": "allones"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_02_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_03_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_04_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_05_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00008000",
+   "mode": "highbits"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_06_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_07_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000002",
+   "mode": "reserved"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_08_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00000000",
+   "mode": "TRY"
+  },
+  "notes": [],
+  "file": "ame.acquire_09_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0x00008000",
+   "mode": "highbits"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_10_ok.json"
+ },
+ {
+  "insn": "ame.acquire",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "descriptor": "0xffffffff",
+   "mode": "allones"
+  },
+  "notes": [
+   "BAD_DESC; ameown stays 0; MS unchanged"
+  ],
+  "file": "ame.acquire_11_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_00_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_01_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_02_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_03_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_04_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_05_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_06_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "none"
+  },
+  "notes": [
+   "release without ownership is a no-op (spec 5.3.2)"
+  ],
+  "file": "ame.release_07_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_08_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "none"
+  },
+  "notes": [
+   "release without ownership is a no-op (spec 5.3.2)"
+  ],
+  "file": "ame.release_09_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "held"
+  },
+  "notes": [
+   "release while owner; ameown=0 afterwards (do not read amestatus after release)"
+  ],
+  "file": "ame.release_10_ok.json"
+ },
+ {
+  "insn": "ame.release",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "ownership": "none"
+  },
+  "notes": [
+   "release without ownership is a no-op (spec 5.3.2)"
+  ],
+  "file": "ame.release_11_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m1",
+   "dtype": "u32",
+   "other": "m27"
+  },
+  "notes": [],
+  "file": "msettyp_00_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m16",
+   "dtype": "f32",
+   "other": "m20"
+  },
+  "notes": [],
+  "file": "msettyp_01_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m10",
+   "dtype": "i32",
+   "other": "m4"
+  },
+  "notes": [],
+  "file": "msettyp_02_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m7",
+   "dtype": "u32",
+   "other": "m9"
+  },
+  "notes": [],
+  "file": "msettyp_03_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m25",
+   "dtype": "f32",
+   "other": "m27"
+  },
+  "notes": [],
+  "file": "msettyp_04_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m6",
+   "dtype": "f32",
+   "other": "m4"
+  },
+  "notes": [],
+  "file": "msettyp_05_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m16",
+   "dtype": "i32",
+   "other": "m18"
+  },
+  "notes": [],
+  "file": "msettyp_06_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m2",
+   "dtype": "u32",
+   "other": "m0"
+  },
+  "notes": [],
+  "file": "msettyp_07_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m0",
+   "dtype": "f32",
+   "other": "m25"
+  },
+  "notes": [],
+  "file": "msettyp_08_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m7",
+   "dtype": "i32",
+   "other": "m15"
+  },
+  "notes": [],
+  "file": "msettyp_09_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m11",
+   "dtype": "f32",
+   "other": "m20"
+  },
+  "notes": [],
+  "file": "msettyp_10_ok.json"
+ },
+ {
+  "insn": "msettyp",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m16",
+   "dtype": "u32",
+   "other": "m28"
+  },
+  "notes": [],
+  "file": "msettyp_11_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m23",
+   "dtype": "i32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_00_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m10",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_01_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m21",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_02_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m21",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_03_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m2",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_04_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m6",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_05_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m15",
+   "dtype": "i32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_06_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m8",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_07_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m4",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_08_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m22",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_09_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m3",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_10_ok.json"
+ },
+ {
+  "insn": "mgettyp",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m10",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "mgettyp_11_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32",
+   "other": "acc1"
+  },
+  "notes": [],
+  "file": "asettyp_00_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "i32",
+   "other": "acc1"
+  },
+  "notes": [],
+  "file": "asettyp_01_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "u32",
+   "other": "acc3"
+  },
+  "notes": [],
+  "file": "asettyp_02_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "i32",
+   "other": "acc0"
+  },
+  "notes": [],
+  "file": "asettyp_03_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32",
+   "other": "acc1"
+  },
+  "notes": [],
+  "file": "asettyp_04_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "u32",
+   "other": "acc3"
+  },
+  "notes": [],
+  "file": "asettyp_05_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "i32",
+   "other": "acc2"
+  },
+  "notes": [],
+  "file": "asettyp_06_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "u32",
+   "other": "acc3"
+  },
+  "notes": [],
+  "file": "asettyp_07_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "u32",
+   "other": "acc0"
+  },
+  "notes": [],
+  "file": "asettyp_08_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "u32",
+   "other": "acc3"
+  },
+  "notes": [],
+  "file": "asettyp_09_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32",
+   "other": "acc3"
+  },
+  "notes": [],
+  "file": "asettyp_10_ok.json"
+ },
+ {
+  "insn": "asettyp",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "i32",
+   "other": "acc1"
+  },
+  "notes": [],
+  "file": "asettyp_11_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_00_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_01_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_02_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_03_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "i32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_04_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_05_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "i32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_06_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "u32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_07_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_08_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_09_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "unset"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_10_ok.json"
+ },
+ {
+  "insn": "agettyp",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "f32"
+  },
+  "notes": [
+   "descriptor read back via mbcast (avoids scalar sampling pitfall)"
+  ],
+  "file": "agettyp_11_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.1r_00_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.1r_01_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "mixed",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.1r_02_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m13",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.1r_03_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.1r_04_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m21",
+   "data": "ones",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.1r_05_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "mixed",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.1r_06_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m13",
+   "data": "mixed",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mls.1r_07_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "zero",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mls.1r_08_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.1r_09_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m23",
+   "data": "mixed",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mls.1r_10_ok.json"
+ },
+ {
+  "insn": "mls.1r",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "seq",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.1r_11_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "mixed",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.cm_00_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.cm_01_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "ones",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.cm_02_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m21",
+   "data": "neg",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.cm_03_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m4",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.cm_04_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 5,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "zero",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mls.cm_05_un.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m12",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.cm_06_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.cm_07_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 8,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "neg",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mls.cm_08_un.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m18",
+   "data": "seq",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.cm_09_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m10",
+   "data": "seq",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.cm_10_ok.json"
+ },
+ {
+  "insn": "mls.cm",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m26",
+   "data": "mixed",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.cm_11_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m21",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.rm_00_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "mixed",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.rm_01_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.rm_02_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m28",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.rm_03_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "data": "seq",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_04_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "zero",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_05_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m1",
+   "data": "seq",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_06_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m4",
+   "data": "zero",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_07_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "mixed",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_08_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "mixed",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mls.rm_09_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "seq",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mls.rm_10_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mls.rm_11_ok.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m21",
+   "data": "zero",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed00_fp16.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m12",
+   "data": "neg",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed01_bf16.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m21",
+   "data": "neg",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed02_i8.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m23",
+   "data": "seq",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed03_fp16.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m2",
+   "data": "neg",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed04_bf16.json"
+ },
+ {
+  "insn": "mls.rm",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m1",
+   "data": "seq",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.rm_packed05_i8.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m14",
+   "data": "neg",
+   "dtype": "u32",
+   "stride": 4
+  },
+  "notes": [
+   "stride=4: overlapping load reads the final image slice"
+  ],
+  "file": "mls.st_00_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m14",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mls.st_01_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 2,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "mixed",
+   "dtype": "unset",
+   "stride": 8
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mls.st_02_un.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m18",
+   "data": "mixed",
+   "dtype": "u32",
+   "stride": 20
+  },
+  "notes": [],
+  "file": "mls.st_04_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "neg",
+   "dtype": "u32",
+   "stride": 64
+  },
+  "notes": [],
+  "file": "mls.st_05_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m24",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 24
+  },
+  "notes": [],
+  "file": "mls.st_08_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "mixed",
+   "dtype": "u32",
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mls.st_09_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 12
+  },
+  "notes": [
+   "stride=12: overlapping load reads the final image slice"
+  ],
+  "file": "mls.st_10_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 20
+  },
+  "notes": [],
+  "file": "mls.st_11_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m25",
+   "data": "neg",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 64
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed00_fp16.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m29",
+   "data": "seq",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed01_bf16.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m6",
+   "data": "ones",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 16
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed02_i8.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m18",
+   "data": "seq",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed03_fp16.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m15",
+   "data": "neg",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 32
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed04_bf16.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m14",
+   "data": "seq",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 16
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.st_packed05_i8.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "mixed",
+   "dtype": "i32",
+   "stride": 20
+  },
+  "notes": [],
+  "file": "mls.tst_01_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 64
+  },
+  "notes": [],
+  "file": "mls.tst_02_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 40
+  },
+  "notes": [],
+  "file": "mls.tst_03_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "zero",
+   "dtype": "f32",
+   "stride": 12
+  },
+  "notes": [
+   "stride=12: overlapping load reads the final image slice"
+  ],
+  "file": "mls.tst_04_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "seq",
+   "dtype": "u32",
+   "stride": 12
+  },
+  "notes": [
+   "stride=12: overlapping load reads the final image slice"
+  ],
+  "file": "mls.tst_05_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "mixed",
+   "dtype": "i32",
+   "stride": 28
+  },
+  "notes": [],
+  "file": "mls.tst_07_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m26",
+   "data": "neg",
+   "dtype": "f32",
+   "stride": 40
+  },
+  "notes": [],
+  "file": "mls.tst_08_ok.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 9,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m13",
+   "data": "zero",
+   "dtype": "unset",
+   "stride": 28
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mls.tst_09_un.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 10,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m22",
+   "data": "zero",
+   "dtype": "unset",
+   "stride": 20
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mls.tst_10_un.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m29",
+   "data": "zero",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 32
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed00_fp16.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m11",
+   "data": "ones",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 48
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed01_bf16.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m29",
+   "data": "mixed",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 48
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed02_i8.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m18",
+   "data": "zero",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed03_fp16.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m19",
+   "data": "neg",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 32
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed04_bf16.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m18",
+   "data": "neg",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 32
+  },
+  "notes": [
+   "source built with model_store; expect = model_load of the same image"
+  ],
+  "file": "mls.tst_packed05_i8.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m15",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_00_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_01_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mss.1r_02_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "seq",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.1r_03_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m12",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_04_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m28",
+   "data": "seq",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mss.1r_05_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m4",
+   "data": "zero",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.1r_06_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m21",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_07_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_08_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "ones",
+   "dtype": "unset"
+  },
+  "notes": [],
+  "file": "mss.1r_09_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mss.1r_10_ok.json"
+ },
+ {
+  "insn": "mss.1r",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.1r_11_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 0,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m9",
+   "data": "neg",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.cm_00_un.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m28",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.cm_01_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m0",
+   "data": "ones",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.cm_02_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 3,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m10",
+   "data": "neg",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.cm_03_un.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m8",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.cm_04_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "ones",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.cm_05_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 6,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m9",
+   "data": "zero",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.cm_06_un.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m19",
+   "data": "zero",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.cm_07_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "data": "mixed",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.cm_08_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m13",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mss.cm_09_ok.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 10,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.cm_10_un.json"
+ },
+ {
+  "insn": "mss.cm",
+  "index": 11,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m14",
+   "data": "ones",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.cm_11_un.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m22",
+   "data": "zero",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_00_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_01_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m1",
+   "data": "ones",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_02_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m10",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_03_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m12",
+   "data": "neg",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mss.rm_04_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 5,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m4",
+   "data": "neg",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.rm_05_un.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m28",
+   "data": "mixed",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mss.rm_06_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 7,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "ones",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.rm_07_un.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 8,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "mixed",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.rm_08_un.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "seq",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_09_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m22",
+   "data": "mixed",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_10_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m4",
+   "data": "neg",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mss.rm_11_ok.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m15",
+   "data": "zero",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [],
+  "file": "mss.rm_packed00_fp16.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m21",
+   "data": "ones",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [],
+  "file": "mss.rm_packed01_bf16.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m1",
+   "data": "ones",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4
+  },
+  "notes": [],
+  "file": "mss.rm_packed02_i8.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m4",
+   "data": "zero",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [],
+  "file": "mss.rm_packed03_fp16.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m19",
+   "data": "mixed",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2
+  },
+  "notes": [],
+  "file": "mss.rm_packed04_bf16.json"
+ },
+ {
+  "insn": "mss.rm",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m24",
+   "data": "ones",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4
+  },
+  "notes": [],
+  "file": "mss.rm_packed05_i8.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 8
+  },
+  "notes": [
+   "stride=8: segments overlap; later segment wins"
+  ],
+  "file": "mss.st_00_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "zero",
+   "dtype": "f32",
+   "stride": 4
+  },
+  "notes": [
+   "stride=4: segments overlap; later segment wins"
+  ],
+  "file": "mss.st_01_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m1",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 24
+  },
+  "notes": [],
+  "file": "mss.st_02_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "zero",
+   "dtype": "f32",
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.st_03_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 4,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m2",
+   "data": "mixed",
+   "dtype": "unset",
+   "stride": 36
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.st_04_un.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 5,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m15",
+   "data": "neg",
+   "dtype": "unset",
+   "stride": 4
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.st_05_un.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 6,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "ones",
+   "dtype": "unset",
+   "stride": 40
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.st_06_un.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "neg",
+   "dtype": "f32",
+   "stride": 28
+  },
+  "notes": [],
+  "file": "mss.st_07_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "mixed",
+   "dtype": "u32",
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.st_08_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m24",
+   "data": "seq",
+   "dtype": "i32",
+   "stride": 40
+  },
+  "notes": [],
+  "file": "mss.st_09_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 10,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "data": "zero",
+   "dtype": "unset",
+   "stride": 12
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.st_10_un.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "data": "neg",
+   "dtype": "u32",
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.st_11_ok.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m4",
+   "data": "ones",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.st_packed00_fp16.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m7",
+   "data": "neg",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.st_packed01_bf16.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m10",
+   "data": "neg",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.st_packed02_i8.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m17",
+   "data": "neg",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.st_packed03_fp16.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m19",
+   "data": "ones",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 64
+  },
+  "notes": [],
+  "file": "mss.st_packed04_bf16.json"
+ },
+ {
+  "insn": "mss.st",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m9",
+   "data": "mixed",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.st_packed05_i8.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 28
+  },
+  "notes": [],
+  "file": "mss.tst_00_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m5",
+   "data": "ones",
+   "dtype": "f32",
+   "stride": 40
+  },
+  "notes": [],
+  "file": "mss.tst_01_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m22",
+   "data": "zero",
+   "dtype": "f32",
+   "stride": 36
+  },
+  "notes": [],
+  "file": "mss.tst_02_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 3,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m15",
+   "data": "zero",
+   "dtype": "unset",
+   "stride": 36
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.tst_03_un.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 4,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "zero",
+   "dtype": "unset",
+   "stride": 8
+  },
+  "notes": [
+   "Md unset (0) -> UN; neither register nor memory changes"
+  ],
+  "file": "mss.tst_04_un.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m29",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 20
+  },
+  "notes": [],
+  "file": "mss.tst_05_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m0",
+   "data": "seq",
+   "dtype": "i32",
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.tst_06_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m1",
+   "data": "seq",
+   "dtype": "u32",
+   "stride": 24
+  },
+  "notes": [],
+  "file": "mss.tst_07_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "seq",
+   "dtype": "u32",
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.tst_08_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m12",
+   "data": "mixed",
+   "dtype": "i32",
+   "stride": 8
+  },
+  "notes": [
+   "stride=8: segments overlap; later segment wins"
+  ],
+  "file": "mss.tst_09_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 8
+  },
+  "notes": [
+   "stride=8: segments overlap; later segment wins"
+  ],
+  "file": "mss.tst_10_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 0,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m7",
+   "data": "seq",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 48
+  },
+  "notes": [],
+  "file": "mss.tst_packed00_fp16.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 1,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m0",
+   "data": "seq",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 64
+  },
+  "notes": [],
+  "file": "mss.tst_packed01_bf16.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 2,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m8",
+   "data": "neg",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 48
+  },
+  "notes": [],
+  "file": "mss.tst_packed02_i8.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 3,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m21",
+   "data": "mixed",
+   "dtype": "fp16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.tst_packed03_fp16.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 4,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m19",
+   "data": "mixed",
+   "dtype": "bf16",
+   "E": 16,
+   "P": 2,
+   "stride": 16
+  },
+  "notes": [],
+  "file": "mss.tst_packed04_bf16.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 5,
+  "outcome": "ok",
+  "family": "packed",
+  "dims": {
+   "reg": "m28",
+   "data": "seq",
+   "dtype": "i8",
+   "E": 8,
+   "P": 4,
+   "stride": 32
+  },
+  "notes": [],
+  "file": "mss.tst_packed05_i8.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m7",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_00_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m25",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_01_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m24",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_02_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m23",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_03_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m11",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_04_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m25",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_05_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m2",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_06_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m2",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_07_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "m29",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.m_08_ok.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 9,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "m12",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mzero.2d.m_09_un.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 10,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "m18",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mzero.2d.m_10_un.json"
+ },
+ {
+  "insn": "mzero.2d.m",
+  "index": 11,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "m29",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Md unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mzero.2d.m_11_un.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_00_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 1,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Ad unset (0) -> UN; acc untouched (zero by initial state)"
+  ],
+  "file": "mzero.2d.acc_01_un.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 2,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_02_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 3,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Ad unset (0) -> UN; acc untouched (zero by initial state)"
+  ],
+  "file": "mzero.2d.acc_03_un.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_04_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc2",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_05_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_06_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 7,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "target": "acc0",
+   "dtype": "unset"
+  },
+  "notes": [
+   "Ad unset (0) -> UN; acc untouched (zero by initial state)"
+  ],
+  "file": "mzero.2d.acc_07_un.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "f32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_08_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc1",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_09_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "i32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_10_ok.json"
+ },
+ {
+  "insn": "mzero.2d.acc",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "target": "acc3",
+   "dtype": "u32"
+  },
+  "notes": [],
+  "file": "mzero.2d.acc_11_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 0,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "dst": "i32",
+   "src": "unset",
+   "scalar": "0xffffffff"
+  },
+  "notes": [
+   "src/dst descriptor unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mbcast.m.x_00_un.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 1,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "dst": "f32",
+   "src": "f32",
+   "scalar": "0x00000001"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_01_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 2,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m25",
+   "dst": "unset",
+   "src": "i32",
+   "scalar": "0x7fffffff"
+  },
+  "notes": [
+   "src/dst descriptor unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mbcast.m.x_02_un.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 3,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m15",
+   "dst": "i32",
+   "src": "unset",
+   "scalar": "0x55aa55aa"
+  },
+  "notes": [
+   "src/dst descriptor unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mbcast.m.x_03_un.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 4,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "dst": "f32",
+   "src": "i32",
+   "scalar": "0x00000007"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_04_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 5,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m2",
+   "dst": "u32",
+   "src": "i32",
+   "scalar": "0x7fffffff"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_05_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m7",
+   "dst": "i32",
+   "src": "u32",
+   "scalar": "0x55aa55aa"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_06_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 7,
+  "outcome": "un",
+  "family": "base",
+  "dims": {
+   "reg": "m6",
+   "dst": "i32",
+   "src": "unset",
+   "scalar": "0x7fffffff"
+  },
+  "notes": [
+   "src/dst descriptor unset (0) -> UN; destination unchanged"
+  ],
+  "file": "mbcast.m.x_07_un.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 8,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "dst": "i32",
+   "src": "i32",
+   "scalar": "0x00000001"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_08_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 9,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "dst": "f32",
+   "src": "i32",
+   "scalar": "0x55aa55aa"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_09_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 10,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m9",
+   "dst": "u32",
+   "src": "u32",
+   "scalar": "0xfffffff9"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_10_ok.json"
+ },
+ {
+  "insn": "mbcast.m.x",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "dst": "u32",
+   "src": "i32",
+   "scalar": "0x00000001"
+  },
+  "notes": [],
+  "file": "mbcast.m.x_11_ok.json"
+ }
+]

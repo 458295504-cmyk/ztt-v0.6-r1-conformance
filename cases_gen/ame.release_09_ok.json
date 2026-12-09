@@ -1,0 +1,8 @@
+{
+ "instruction": "ame.release",
+ "fields": {},
+ "expect": {
+  "ameown": 0
+ },
+ "acquire": false
+}

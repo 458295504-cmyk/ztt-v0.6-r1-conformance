@@ -1,0 +1,12 @@
+PASS ame.acquire_00_ok.log
+PASS ame.acquire_01_ok.log
+PASS ame.acquire_02_ok.log
+PASS ame.acquire_03_ok.log
+PASS ame.acquire_04_ok.log
+PASS ame.acquire_05_ok.log
+PASS ame.acquire_06_ok.log
+PASS ame.acquire_07_ok.log
+PASS ame.acquire_08_ok.log
+PASS ame.acquire_09_ok.log
+PASS ame.acquire_10_ok.log
+PASS ame.acquire_11_ok.log

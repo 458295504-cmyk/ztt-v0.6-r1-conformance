@@ -1,0 +1,107 @@
+[
+ {
+  "insn": "mls.st",
+  "index": 3,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 2
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mls.st",
+  "index": 6,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "f32",
+   "stride": 1
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mls.st",
+  "index": 7,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 3
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mls.tst",
+  "index": 0,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 3
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mls.tst",
+  "index": 6,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 1
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mls.tst",
+  "index": 11,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 1
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ },
+ {
+  "insn": "mss.tst",
+  "index": 11,
+  "outcome": "probe",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "data": "seq",
+   "dtype": "i32",
+   "stride": 2
+  },
+  "notes": [
+   "Q1: non-word stride; gem5 executes without trap (measured)"
+  ]
+ }
+]

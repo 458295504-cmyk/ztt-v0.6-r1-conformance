@@ -1,0 +1,50 @@
+{
+ "instruction": "mzero.2d.m",
+ "fields": {
+  "md": 24
+ },
+ "types": {
+  "m24": "0x20300120"
+ },
+ "tiles": {
+  "m24": [
+   "0xffffffe4",
+   "0xffffffe3",
+   "0xffffffe2",
+   "0xffffffe1",
+   "0xffffffe0",
+   "0xffffffdf",
+   "0xffffffde",
+   "0xffffffdd",
+   "0xffffffdc",
+   "0xffffffdb",
+   "0xffffffda",
+   "0xffffffd9",
+   "0xffffffd8",
+   "0xffffffd7",
+   "0xffffffd6",
+   "0xffffffd5"
+  ]
+ },
+ "expect": {
+  "m24": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000"
+  ],
+  "amestatus": 0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "instruction": "agettyp",
+ "fields": {
+  "rd": 10,
+  "ad": 31
+ },
+ "types": {
+  "acc1": "i32",
+  "m4": "i32"
+ },
+ "registers": {
+  "a1": "0x40000020"
+ },
+ "after": [
+  [
+   "mbcast.m.x",
+   {
+    "md": 4,
+    "rs1": 10,
+    "rs2": 11
+   }
+  ]
+ ],
+ "expect_trap": 2
+}

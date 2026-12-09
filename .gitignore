@@ -1,0 +1,9 @@
+# build/runtime artifacts
+__pycache__/
+*.pyc
+*.pyo
+results/case.*/
+isa/results/case.*/
+*.elf
+*.log.tmp
+*.m5out/

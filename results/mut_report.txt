@@ -1,0 +1,5 @@
+
+== verdicts by prior ==
+  equiv     PASS         41
+  illegal   PASS         39
+  semantic  PASS         83
