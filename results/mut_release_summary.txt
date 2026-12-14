@@ -1,0 +1,35 @@
+# Mutation probes for ame.release (REL-* operators), judged on gem5 2026-12-14
+# format follows results/mut_report.txt; one gem5 run per row, verdict from
+# mutate.py --run (equiv rows also require ACTUAL == seed ACTUAL, key by key)
+#
+# determinism check (same command line as the 2026-12-07 full run):
+#   python3 isa/mutate.py --seeds cases_r1 --out /tmp/cases_mut_new --per-op 2
+# all 163 existing mutants byte-identical; only 3 REL mutants added (166 total)
+#
+# rationale: ame.release has no operand fields, so REL-* mutate the case frame
+# (before-helpers).  illegal prior: not constructible - the only illegal
+# precondition (MS=Off, spec 5.2) cannot be set up by the case JSON (case.S
+# enables MS via mstatus before the target), and release-while-not-owning is
+# explicitly defined as a no-op (5.3.2), already covered by the noown seed.
+# semantic prior: not constructible - the observable outcome space is {ameown=0},
+# identical for every well-defined variant; see docs/02 section 8.5.
+#
+# mutant                                  prior   expect           actual          verdict
+ame.release.noown__REL-1__0__equiv.json   equiv   PASS (ameown=0)  PASS ameown=0x0  PASS
+release__REL-1__0__equiv.json             equiv   PASS (ameown=0)  PASS ameown=0x0  PASS
+release__REL-2__0__equiv.json             equiv   PASS (ameown=0)  PASS ameown=0x0  PASS
+
+== verdicts by prior ==
+  equiv     PASS         3
+
+== finding during bring-up (resolved as transform-side, not a gem5 deviation) ==
+The first REL-1/REL-2 revisions also asserted expect amestatus=0.  Every such
+mutant trapped with mcause=2 at the framework's `csrr t1, amestatus` sample
+(mtval=0x80002373).  Diagnosis: the sample runs after the target, ameown.OWNED=0
+then, and spec 5.2 requires every access to a writable AME context CSR to trap
+when not owning (amestatus is writable per 3.2.7; ameown is exempt as a
+capability read).  gem5 checkAMECSRAccess implements 5.2 verbatim, so the trap
+is spec-conformant; the assertion was unsatisfiable by construction and was
+removed from both operators.  Diagnostic mutants without the assertion PASS 3/3
+with ACTUAL ameown 0x0 identical to their seeds.  Both release seeds re-run on
+gem5 the same day: PASS (no environment drift).

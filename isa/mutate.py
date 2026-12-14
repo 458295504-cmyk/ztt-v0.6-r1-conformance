@@ -347,6 +347,44 @@ def _(case, site):
     return case, "equiv", "re-acquire inserted before target; all expectations unchanged"
 
 
+# ---- REL: ame.release (no operand fields -> helper-instruction mutants) ----
+@op("REL-1", "equiv")
+def _(case):
+    """Second release before the target.  Owned seed: release then no-op release.
+    No-own seed: no-op twice.  Final ameown identical (spec 5.3.2: release while
+    not owning is a no-op that keeps MS, and release clears ameown)."""
+    if case["instruction"] != "ame.release":
+        return []
+    return [Site("REL-1", ("before",), None)]
+
+
+@apply("REL-1")
+def _(case, site):
+    case.setdefault("before", []).append(["ame.release", {}])
+    # NB: do NOT add expect amestatus here.  The framework samples expect CSRs
+    # *after* the target, and after a release ameown.OWNED=0, so per spec 5.2
+    # every access to a writable AME context CSR (amestatus is one, 3.2.7)
+    # traps.  ameown is a capability read and stays legal.
+    return case, "equiv", "extra release before target; final ameown unchanged (spec 5.3.2)"
+
+
+@op("REL-2", "equiv")
+def _(case):
+    """release does not read or write M state: dirty m8 via msettyp (owned, so the
+    helper itself is well-defined) and assert the release outcome is unchanged."""
+    if case["instruction"] != "ame.release" or case.get("acquire", True) is not True:
+        return []          # unowned seed: msettyp before target would trap, not equiv
+    return [Site("REL-2", ("before",), None)]
+
+
+@apply("REL-2")
+def _(case, site):
+    case.setdefault("registers", {})["a6"] = hx(I32)     # descriptor for rs1=x16
+    case.setdefault("before", []).append(["msettyp", {"md": 8, "rs1": 16}])
+    # expect amestatus is illegal after the target (see REL-1 note, spec 5.2)
+    return case, "equiv", "m8 descriptor dirtied (i32) before release; ownership outcome unchanged"
+
+
 # ---- TYP ------------------------------------------------------------------
 @op("TYP-2", "semantic")
 def _(case):

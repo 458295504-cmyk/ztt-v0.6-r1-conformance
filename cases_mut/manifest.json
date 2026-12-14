@@ -1465,5 +1465,32 @@
   "site": "ZR-3@types.m2='i32' {}",
   "prior": "illegal",
   "note": "Md=0 -> UN=1, destination unchanged"
+ },
+ {
+  "file": "release__REL-1__0__equiv.json",
+  "seed": "release.json",
+  "seed_path": "isa/cases_r1/release.json",
+  "op": "REL-1",
+  "site": "REL-1@before=None {}",
+  "prior": "equiv",
+  "note": "extra release before target; final ameown unchanged (spec 5.3.2)"
+ },
+ {
+  "file": "release__REL-2__0__equiv.json",
+  "seed": "release.json",
+  "seed_path": "isa/cases_r1/release.json",
+  "op": "REL-2",
+  "site": "REL-2@before=None {}",
+  "prior": "equiv",
+  "note": "m8 descriptor dirtied (i32) before release; ownership outcome unchanged"
+ },
+ {
+  "file": "ame.release.noown__REL-1__0__equiv.json",
+  "seed": "ame.release.noown.json",
+  "seed_path": "isa/cases_r1/var/ame.release.noown.json",
+  "op": "REL-1",
+  "site": "REL-1@before=None {}",
+  "prior": "equiv",
+  "note": "extra release before target; final ameown unchanged (spec 5.3.2)"
  }
 ]

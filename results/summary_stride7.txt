@@ -1,0 +1,17 @@
+non-word stride（1/2/3 字节）用例：gen_variant.py 补齐完整预期后 gem5 实测
+日期：2026-12-14　环境：服务器 172.16.100.101，gem5 AME_gem5-ztt-v0.6-dev，isa/run.sh case
+生成目录：/tmp/stride7/cases_new（--count 12 --packed 6，probes.json 变为空）
+这 7 个用例原为 probe（无 fields，不可运行），现在带完整预期（fields 含 rs2=11、a1=stride）。
+复算：独立位级模型（recheck7.py，与生成器零共享代码）7/7 一致；tools/crosscheck.py
+对 257 个原有用例判定不变（其 strided 模拟是字粒度，只对这 7 个字节粒度用例误报，
+见 251 行字级模型局限说明）。
+mls.st_03_ok | PASS | stride=2, i32, load, m27；独立复算一致
+mls.st_06_ok | PASS | stride=1, f32, load, m3；独立复算一致
+mls.st_07_ok | PASS | stride=3, i32, load, m3；独立复算一致
+mls.tst_00_ok | PASS | stride=3, i32, load, m11；独立复算一致
+mls.tst_06_ok | PASS | stride=1, i32, load, m20；独立复算一致
+mls.tst_11_ok | PASS | stride=1, i32, load, m17；独立复算一致
+mss.tst_11_ok | PASS | stride=2, i32, store, m27；独立复算一致
+结论：7/7 PASS。gem5 对非 word 倍数 stride 的行为（不 trap、字节级寻址、后段覆盖）
+与 §2.6 位偏移公式一致（与 docs/03 的 23 个探针结论吻合），未发现 gem5 违例。
+日志：/tmp/stride7/<case>.console；产物 /tmp/stride7/results/case.*。

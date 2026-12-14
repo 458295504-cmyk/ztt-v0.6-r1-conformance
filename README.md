@@ -11,21 +11,21 @@ Ztt（Attached Matrix Extension）v0.6 规范中 **R1 组 19 条指令**在 gem5
 | 清零 | `mzero.2d.m` `mzero.2d.acc` |
 | 广播 | `mbcast.m.x` |
 
-## 结论（截至 2026-12-07）
+## 结论（截至 2026-12-14）
 
 **没有发现 gem5 违反 Ztt v0.6 规范的行为。** 证据与归因见 [`docs/03_探针实测结果.md`](docs/03_探针实测结果.md) §5。
 
 | 用例来源 | 数量 | gem5 结果 | 明细 |
 |---|---:|---|---|
-| 覆盖引导生成器，基础 | 221 | 221 PASS | 首轮 215 PASS / 6 FAIL；6 个 FAIL 是生成器编码 bug（见下），修复后重跑 12/12 PASS |
+| 覆盖引导生成器，基础 | 228 | 228 PASS | 首轮 215 PASS / 6 FAIL；6 个 FAIL 是生成器编码 bug（见下），修复后重跑 12/12 PASS；12-14 补齐 7 个非 word stride 用例，7/7 PASS |
 | 覆盖引导生成器，packed（fp16 / bf16 / int8） | 36 | 36 PASS | `results/summary_packed36.txt` |
-| 变异测试，equiv | 41 | 41 PASS | `results/mut_verdicts.json` |
+| 变异测试，equiv | 44 | 44 PASS | `results/mut_verdicts.json`（163）+ `results/mut_release_summary.txt`（12-14 新增 3 个 release 变异体） |
 | 变异测试，semantic | 83 | 83 PASS | 同上 |
 | 变异测试，illegal | 39 | 39 PASS | 同上 |
 | 人工基线 + 变化例 | 34 | 34 PASS | `results/summary_seeds34.txt` |
 | 规范模糊点专项探针 | 69 | 全部归因 | 见 `docs/03` §1、§4 |
 
-合计 **554 个用例**在 gem5 上执行，当前状态下 0 FAIL、0 INCONCLUSIVE。
+合计 **564 个用例**在 gem5 上执行，当前状态下 0 FAIL、0 INCONCLUSIVE。
 
 另有 **Native 路线**（MLIR → 编译 → 链接 → gem5，同事流程图的最底框）：34 个人工种子 × 2 腿（buddy-llc / Ruyi llc）= **68 次运行全部 PASS**，见 [`docs/06` §7](docs/06_buddy_v0.1.9_intrinsic对照.md) 和 `results/native_summary_20261209.txt`。
 
@@ -63,13 +63,13 @@ gem5 实测支持的数据类型描述符：i32 `0x40000020`、u32 `0x20`、f32 
 │   ├── mutate.py               变异器
 │   ├── gen_native.py           Native 路线：case JSON → typed MLIR
 │   └── cases_r1/               人工用例 34 个：顶层 15 个基线，var/ 19 个变化例
-├── cases_gen/                  生成器输出（259 个文件）
-│   ├── <insn>_NN_<ok|un>.json  221 个基础用例
+├── cases_gen/                  生成器输出（266 个文件）
+│   ├── <insn>_NN_<ok|un>.json  228 个基础用例（含 7 个非 word stride，12-14 补齐）
 │   ├── <insn>_packedNN_<type>.json   36 个 packed 用例
 │   ├── manifest.json           每个用例的指令、维度取值、outcome
-│   └── probes.json             7 个未生成用例的采样点（非 word 倍数 stride）
-├── cases_mut/                  变异器输出（164 个文件）
-│   ├── <seed>__<op>__<n>__<prior>.json   163 个变异体
+│   └── probes.json             空列表（非 word stride 采样点已全部转为正式用例）
+├── cases_mut/                  变异器输出（167 个文件）
+│   ├── <seed>__<op>__<n>__<prior>.json   166 个变异体（含 12-14 新增 3 个 release）
 │   └── manifest.json           种子、算子、变异位置、先验、说明
 ├── native/                     Native 路线（MLIR → gem5 端到端）
 │   ├── run.sh                  用法：bash native/run.sh case <json>（双腿编译 + gem5 判定）
@@ -87,32 +87,34 @@ gem5 实测支持的数据类型描述符：i32 `0x40000020`、u32 `0x20`、f32 
 │   ├── crosscheck_mut.py       变异体预期值的独立复算
 │   ├── probes/                 规范模糊点探针脚本 + 23 个 gem5 原始日志
 │   └── native_r1/              Buddy/Ruyi 两侧的原始证据（MLIR、LLVM IR、汇编、XAME 定义）
-└── results/                    运行结果（7 个文件）
+└── results/                    运行结果（9 个文件）
     ├── summary_base221.txt     221 基础用例逐个判定（修复 acquire 之前）
     ├── summary_acq_fix.txt     修复后 12 个 acquire 用例
+    ├── summary_stride7.txt     7 个非 word stride 用例（12-14 补齐）
     ├── summary_packed36.txt    36 个 packed 用例
     ├── summary_seeds34.txt     34 个人工用例（含每条判定的时间与来源）
     ├── native_summary_20261209.txt   Native 路线 34 种子 × 2 腿，全部 PASS
-    ├── mut_verdicts.json       163 个变异体逐个判定
+    ├── mut_verdicts.json       变异体逐个判定（12-07 的 163 个；12-14 新增 3 个见 mut_release_summary.txt）
+    ├── mut_release_summary.txt 3 个 release 变异体判定（12-14 补齐）
     └── mut_report.txt          变异判定汇总
 ```
 
 ## 覆盖情况
 
-**生成器（`cases_gen/`，257 个用例，19 条指令全部覆盖）**
+**生成器（`cases_gen/`，264 个用例，19 条指令全部覆盖）**
 
 | 维度 | 取值（出现次数） |
 |---|---|
-| 数据类型 | i32 66、u32 41、f32 40、unset 38、fp16 12、bf16 12、int8 12 |
-| stride（`.st/.tst`） | 4、8、12、16、20、24、28、32、36、40、48、64 |
+| 数据类型 | i32 72、u32 41、f32 41、unset 38、fp16 12、bf16 12、int8 12 |
+| stride（`.st/.tst`） | 1、2、3、4、8、12、16、20、24、28、32、36、40、48、64（非 word 倍数 1/2/3 已于 12-14 补齐完整预期） |
 | 寄存器 | m0–m29（m30/m31 留作 read-back）、acc0–acc3 |
-| outcome | ok 228（精确预期）、un 29（预期 UN=1 且目的不变） |
+| outcome | ok 235（精确预期）、un 29（预期 UN=1 且目的不变） |
 
 逐用例的维度取值见 `cases_gen/manifest.json`。
 
-**变异器（`cases_mut/`，163 个变异体，32 个种子）**
+**变异器（`cases_mut/`，166 个变异体，34 个种子）**
 
-29 个算子，覆盖 18 条指令。**`ame.release` 没有任何变异体**：现有算子都不以它为目标。
+34 个算子，覆盖 19 条指令（12-14 新增 REL-1/REL-2 后 **`ame.release` 不再是空白**：3 个 equiv 变异体，判定见 `results/mut_release_summary.txt`）。
 
 3 个算子注册了但本次没有产出：TYP-2、BC-7、BC-9 —— 它们需要的种子形态在 `isa/cases_r1` 里不存在（详见 `docs/02` §8.5）。
 
@@ -122,8 +124,8 @@ gem5 实测支持的数据类型描述符：i32 `0x40000020`、u32 `0x20`、f32 
 # 服务器环境；在 isa/ 目录下
 source ~/.ame_test_env.sh
 
-python3 gen_variant.py --out /tmp/cases_gen --count 12 --packed 6       # 257 个生成用例
-python3 mutate.py   --seeds cases_r1 --out /tmp/cases_mut --per-op 2     # 163 个变异体
+python3 gen_variant.py --out /tmp/cases_gen --count 12 --packed 6       # 264 个生成用例
+python3 mutate.py   --seeds cases_r1 --out /tmp/cases_mut --per-op 2     # 166 个变异体
 
 for f in /tmp/cases_gen/*.json; do bash run.sh case "$f"; done           # 运行
 python3 mutate.py --run /tmp/cases_mut --results /tmp/mut_res            # 变异：跑 + 判定
@@ -137,12 +139,10 @@ python3 ../tools/layout_model.py <log 目录>                              # 独
 
 ## 已知的覆盖缺口
 
-- **非 word 倍数 stride**（1/2/3）：生成器把它们记在 `probes.json` 而不生成用例。gem5 实测不 trap，且布局与 §2.6 位偏移公式一致（23 个标签探针），但生成器还没有为它们推导预期
-- **base 非对齐 trap**（mcause=4/6）：框架的 `registers.*.word` 只能按 4 字节选偏移，测不了
-- **setup 阶段 UN≠0 的用例**：框架的 `initial_status` 检查会判 UNRESOLVED
 - **packed + column-major**（`mls.cm`/`mss.cm` + fp16/bf16/int8）：规范 §2.6.1 没给段内位偏移公式，gem5 未测；两个生成器都明确排除
 - **mbcast → fp16/bf16 的转换**：BC-7/9 只做了 f32 目的
-- **`ame.release` 无变异体**；BOUNDED_WAIT 的 TIMEOUT 路径需要多 hart 竞争，当前框架测不了
+- **BOUNDED_WAIT 的 TIMEOUT 路径**：需要多 hart 竞争，当前框架测不了；`ame.release` 的 illegal/semantic 变异形态原理上构造不出（见 `docs/02` §8.5）
+- **框架限制**（不改框架做不到的）：base 非对齐 trap、setup 阶段 UN≠0、UN 清零、标量采样时机；release 用例不能断言 `amestatus`（§5.2 未持有时访问必 trap，见 `results/mut_release_summary.txt`）
 
 ## 可向规范组反馈的点
 

@@ -18,6 +18,10 @@ Empirical gem5 facts baked in (measured 2026-12-03, see constraint table):
     slice by slice; expectations are computed from the constructed memory.
   - mbcast supports i32<->u32 and i32->f32 conversions; f32->f32
     canonicalises NaN.
+  - non-word strides (1/2/3) do NOT trap and the layout is byte-granular
+    (docs/03, 23 layout probes): the strided helpers below are bit-exact per
+    spec 2.6, so stride 1/2/3 cases carry full expectations ("ok") instead of
+    being skipped as probes (changed 2026-12-14).
 
 Output: plain case JSON accepted by isa/case_recipe.py.  Metadata goes to
 manifest.json (the framework rejects unknown JSON keys).
@@ -57,6 +61,7 @@ ALL_INSNS = [
 SCALARS = [0, 1, 7, -1, -7, 0x7FFFFFFF, -0x80000000, 0x55AA55AA]
 STRIDES_OK = [16, 24, 32, 40, 48, 64]          # word multiples: segments stay aligned
 STRIDES_PROBE = [0, 4, 8, 12, 20, 28, 36, 1, 2, 3]
+
 PATTERNS = ["seq", "zero", "ones", "neg", "mixed"]
 # descriptor dimension for typed memory ops: "unset" = leave Md at 0 (UN case)
 MEM_DTYPES = ["i32", "i32", "u32", "f32", "unset"]
@@ -197,73 +202,91 @@ class Case:
 
 
 # ------------------------------------------------------------- memory ----
+# Bit-exact helpers for the strided forms (spec 2.6).  Strides here are plain
+# byte counts; segments may overlap at any byte offset (gem5 measured, docs/03:
+# stride 1/2/3 do not trap and follow the same byte-granular layout).  For
+# stride % 4 == 0 these produce byte-identical images to the former
+# word-granular arithmetic, so generated cases (and the RNG stream) are
+# unchanged except for the seven former non-word-stride probes.
 def size_for(stride_bytes):
+    """Buffer size in words for the strided forms.  Layout per spec 2.6 with
+    E=32, P=1: the last segment of either shape starts at (N-1)*stride bytes
+    and holds ceil(N*E/8) = 16 bytes.  3*stride/4 words + NELEM+4 sentinel
+    words covers that span for every word-multiple stride (byte strides
+    1/2/3 need at most (N-1)*3+16 = 25 bytes, within the same margin); the
+    formula is kept value-identical to the pre-bit-exact one on word multiples
+    so existing word-stride cases stay byte-identical (determinism)."""
     return max(3 * (stride_bytes // 4) + NELEM + 4, 8 * N)
 
 
-def st_image(t, stride_bytes, size):
-    """Memory written by mss.st: N row segments, segment i at i*s words.
-    Later segments win on overlap (spec 2.6)."""
-    mem = [SENTINEL_MEM] * size
-    s = stride_bytes // 4
+def _strided_image(t, kind, stride_bytes, size):
+    """Final memory image after the store: segments put in ascending order at
+    base + seg*stride bytes, each 16 bytes wide, later segment wins overlap
+    (bit-level put, spec 2.6).  Elements follow the register bit-string order
+    (sq*N*N + i*N + j, squares ascending row-major).  For word-multiple
+    strides this is byte-identical to the previous word-granular writes."""
+    mem = bytearray()
+    for _ in range(size):
+        mem += SENTINEL_MEM.to_bytes(4, "little")
+    elems = [0] * (N * N)
     for i in range(N):
         for j in range(N):
-            if i * s + j < len(mem):
-                mem[i * s + j] = t[i * N + j]
-    return mem
+            elems[i * N + j] = t[i * N + j]
+    model_store(kind, mem, elems, 32, 1, stride_bytes)
+    return [int.from_bytes(mem[k:k + 4], "little") for k in range(0, len(mem), 4)]
+
+
+def st_image(t, stride_bytes, size):
+    """Memory written by mss.st: N row segments, segment i at i*stride bytes.
+    Later segments win on overlap (spec 2.6)."""
+    return _strided_image(t, "st", stride_bytes, size)
 
 
 def tst_image(t, stride_bytes, size):
-    """Memory written by mss.tst: N column segments, segment j at j*s words,
+    """Memory written by mss.tst: N column segments, segment j at j*stride bytes,
     each holding column j.  Later segments win on overlap."""
-    mem = [SENTINEL_MEM] * size
-    s = stride_bytes // 4
-    for j in range(N):
-        for i in range(N):
-            if j * s + i < len(mem):
-                mem[j * s + i] = t[i * N + j]
-    return mem
+    return _strided_image(t, "tst", stride_bytes, size)
+
+
+def _strided_load(src, kind, stride_bytes):
+    """M register produced by an mls.st/tst reading byte image `src` (words or
+    hex strings): segment bits are gathered from base + seg*stride (bit get)."""
+    mem = bytearray()
+    for w in src:
+        v = int(w, 0) if isinstance(w, str) else w & 0xFFFFFFFF
+        mem += v.to_bytes(4, "little")
+    elems = model_load(kind, mem, 32, 1, stride_bytes)
+    return tile_of_elems(elems, 32)
 
 
 def st_load_expect(src, stride_bytes):
     """M register produced by mls.st reading memory `src` (row segments)."""
-    s = stride_bytes // 4
-    out = []
-    for i in range(N):
-        for j in range(N):
-            k = i * s + j
-            out.append(src[k] if k < len(src) else SENTINEL_MEM)
-    return out
+    return _strided_load(src, "st", stride_bytes)
 
 
 def tst_load_expect(src, stride_bytes):
     """M register produced by mls.tst reading memory `src` (column segments)."""
-    s = stride_bytes // 4
-    out = []
-    for i in range(N):
-        for j in range(N):
-            k = j * s + i
-            out.append(src[k] if k < len(src) else SENTINEL_MEM)
-    return out
+    return _strided_load(src, "tst", stride_bytes)
 
 
 def strided_source(t, kind, stride_bytes):
-    """Memory image laid out so that a NON-overlapping mls.st/tst yields tile t.
-    With overlapping segments the load result differs from t; callers compute
-    the expectation with st_load_expect/tst_load_expect from this image."""
-    s = stride_bytes // 4
-    mem = [SENTINEL_MEM] * size_for(stride_bytes)
-    if kind == "st":
-        for i in range(N):
-            for j in range(N):
-                if i * s + j < len(mem):
-                    mem[i * s + j] = t[i * N + j]
-    else:
-        for i in range(N):
-            for j in range(N):
-                if j * s + i < len(mem):
-                    mem[j * s + i] = t[i * N + j]
-    return mem
+    """Memory image laid out so that an mls.st/tst read produces a tile-derived
+    register.  Byte-granular (spec 2.6): element (i,j) of shape `kind` sits at
+    byte offset seg(kind,i,j)*stride + 4*slot(kind,i,j).  Element writes follow
+    the historical i-outer loop order, which for word-multiple strides is
+    byte-identical to the previous word-granular strided_source (and for
+    non-overlapping segments equals the store image; overlapping byte-stride
+    segments keep the same later-element-wins semantics per write order).
+    Callers compute the expectation with st_load_expect/tst_load_expect."""
+    mem = bytearray()
+    for _ in range(size_for(stride_bytes)):
+        mem += SENTINEL_MEM.to_bytes(4, "little")
+    slots = [(i, j) for i in range(N) for j in range(N)]
+    for i, j in slots:
+        seg = i if kind == "st" else j          # .st: row segments; .tst: column segments
+        off = j if kind == "st" else i          # element position inside the segment
+        _bits_put(mem, seg * stride_bytes + 4 * off, 32, t[i * N + j])
+    return [int.from_bytes(mem[k:k + 4], "little") for k in range(0, len(mem), 4)]
 
 
 # ------------------------------------------- packed (E, P) model, spec 2.6 ----
@@ -561,10 +584,8 @@ def gen_mem(rng, insn):
     if kind in ("st", "tst"):
         stride = s.pick("stride", STRIDES_OK + STRIDES_PROBE)
         c.dims["stride"] = stride
-        if stride % 4:                        # Q1: measured OK on gem5, expectation is a byte-shifted read
-            c.outcome = "probe"
-            c.notes.append("Q1: non-word stride; gem5 executes without trap (measured)")
-            return c
+        if stride % 4:                        # Q1: measured OK on gem5 (docs/03), layout is byte-granular
+            c.notes.append(f"non-word stride {stride}: byte-granular layout per spec 2.6 (docs/03 measured)")
         c.imm("a1", stride)
 
     key = "ms1" if is_store else "md"

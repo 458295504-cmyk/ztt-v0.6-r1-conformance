@@ -1581,6 +1581,23 @@
  },
  {
   "insn": "mls.st",
+  "index": 3,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "data": "ones",
+   "dtype": "i32",
+   "stride": 2
+  },
+  "notes": [
+   "non-word stride 2: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=2: overlapping load reads the final image slice"
+  ],
+  "file": "mls.st_03_ok.json"
+ },
+ {
+  "insn": "mls.st",
   "index": 4,
   "outcome": "ok",
   "family": "base",
@@ -1606,6 +1623,40 @@
   },
   "notes": [],
   "file": "mls.st_05_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "f32",
+   "stride": 1
+  },
+  "notes": [
+   "non-word stride 1: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=1: overlapping load reads the final image slice"
+  ],
+  "file": "mls.st_06_ok.json"
+ },
+ {
+  "insn": "mls.st",
+  "index": 7,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m3",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 3
+  },
+  "notes": [
+   "non-word stride 3: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=3: overlapping load reads the final image slice"
+  ],
+  "file": "mls.st_07_ok.json"
  },
  {
   "insn": "mls.st",
@@ -1775,6 +1826,23 @@
  },
  {
   "insn": "mls.tst",
+  "index": 0,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m11",
+   "data": "neg",
+   "dtype": "i32",
+   "stride": 3
+  },
+  "notes": [
+   "non-word stride 3: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=3: overlapping load reads the final image slice"
+  ],
+  "file": "mls.tst_00_ok.json"
+ },
+ {
+  "insn": "mls.tst",
   "index": 1,
   "outcome": "ok",
   "family": "base",
@@ -1849,6 +1917,23 @@
  },
  {
   "insn": "mls.tst",
+  "index": 6,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m20",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 1
+  },
+  "notes": [
+   "non-word stride 1: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=1: overlapping load reads the final image slice"
+  ],
+  "file": "mls.tst_06_ok.json"
+ },
+ {
+  "insn": "mls.tst",
   "index": 7,
   "outcome": "ok",
   "family": "base",
@@ -1906,6 +1991,23 @@
    "Md unset (0) -> UN; neither register nor memory changes"
   ],
   "file": "mls.tst_10_un.json"
+ },
+ {
+  "insn": "mls.tst",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m17",
+   "data": "zero",
+   "dtype": "i32",
+   "stride": 1
+  },
+  "notes": [
+   "non-word stride 1: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=1: overlapping load reads the final image slice"
+  ],
+  "file": "mls.tst_11_ok.json"
  },
  {
   "insn": "mls.tst",
@@ -3026,6 +3128,23 @@
    "stride=8: segments overlap; later segment wins"
   ],
   "file": "mss.tst_10_ok.json"
+ },
+ {
+  "insn": "mss.tst",
+  "index": 11,
+  "outcome": "ok",
+  "family": "base",
+  "dims": {
+   "reg": "m27",
+   "data": "seq",
+   "dtype": "i32",
+   "stride": 2
+  },
+  "notes": [
+   "non-word stride 2: byte-granular layout per spec 2.6 (docs/03 measured)",
+   "stride=2: segments overlap; later segment wins"
+  ],
+  "file": "mss.tst_11_ok.json"
  },
  {
   "insn": "mss.tst",

@@ -1,0 +1,13 @@
+{
+ "instruction": "ame.release",
+ "fields": {},
+ "expect": {
+  "ameown": 0
+ },
+ "before": [
+  [
+   "ame.release",
+   {}
+  ]
+ ]
+}
